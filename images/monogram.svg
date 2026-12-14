@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="96" fill="#e0a526"/>
+  <circle cx="100" cy="100" r="84" fill="#0b2545"/>
+  <text x="100" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#ffffff">MS</text>
+  <polyline points="45,135 75,105 100,118 130,80 155,62" fill="none" stroke="#e0a526" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="155,48 168,70 145,70" fill="#e0a526" transform="rotate(35 155 62)"/>
+</svg>

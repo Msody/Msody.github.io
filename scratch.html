@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kitchen Notebook</title>
+  <link rel="stylesheet" href="css/scratch.css">
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+
+  <div class="topbar">
+    <span class="brand">Kitchen Notebook</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="resume.html">Résumé</a>
+      <a href="app.html">Stock Sim (web app)</a>
+    </nav>
+  </div>
+
+  <div class="hero" id="top">
+    <div class="hero-text">
+      <h1>Why I love to cook</h1>
+      <p>Cooking is how I unwind after a shift at the warehouse. A recipe works a lot like a spreadsheet: get the inputs right, follow the steps, and the output is something everyone wants to eat. This page collects my favorite technique, a video I learned from, and some data on everyone's favorite dessert.</p>
+      <p class="jump">Jump to:
+        <a href="#recipe">The recipe</a> ·
+        <a href="#video">The video</a> ·
+        <a href="#data">The data</a> ·
+        <a href="#app">My web app</a>
+      </p>
+    </div>
+    <div class="hero-image">
+      <img src="images/skillet.svg" alt="Illustration of eggs cooking in a skillet">
+    </div>
+  </div>
+
+  <div class="layout">
+
+    <div class="card" id="recipe">
+      <h2>Perfect scrambled eggs</h2>
+      <p>The first thing I learned to cook really well. Low heat and patience make all the difference.</p>
+      <ol>
+        <li>Gather your ingredients:
+          <ul>
+            <li>3 cold eggs</li>
+            <li>1 tablespoon of butter</li>
+            <li>Salt, pepper, and chives</li>
+          </ul>
+        </li>
+        <li>Crack the eggs into a cold pan with the butter. Don't season yet.</li>
+        <li>Cook over medium heat, stirring constantly:
+          <ul>
+            <li>Move the pan on and off the heat so the eggs never get rubbery</li>
+            <li>Keep scraping the bottom and sides</li>
+          </ul>
+        </li>
+        <li>Take them off the heat while they're still a little soft, then season and serve.</li>
+      </ol>
+    </div>
+
+    <div class="card sidebar">
+      <h2>My go-to dishes</h2>
+      <ul>
+        <li>Scrambled eggs on sourdough</li>
+        <li>Chicken fried rice</li>
+        <li>Homemade pizza</li>
+        <li>High-protein overnight oats</li>
+      </ul>
+      <p class="tip"><strong>Tip:</strong> Read the whole recipe before you start. It's like reading the assignment before you write the code.</p>
+    </div>
+
+    <div class="card wide" id="video">
+      <h2>The video that taught me</h2>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/PUP7U5vTMM0" title="Gordon Ramsay's perfect scrambled eggs"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="card wide" id="data">
+      <h2>Cookie data (interactive Tableau)</h2>
+      <p>An interactive cookie dashboard from Tableau Public. Hover over and click the charts to explore.</p>
+      <div class="tableau-wrap">
+        <tableau-viz id="cookieViz"
+          src="https://public.tableau.com/views/CookieDashboard_17907365455540/LandingPage"
+          toolbar="bottom" hide-tabs>
+        </tableau-viz>
+      </div>
+    </div>
+
+    <div class="card wide app-card" id="app">
+      <h2>My web app: Stock Market Simulator</h2>
+      <p>I'm studying finance, so I built a stock-trading game with AI's help. You start with $10,000, prices move every "day," and news events shake up the market. Try to beat the market before day 60.</p>
+      <a class="button" href="app.html">Play the Stock Simulator &rarr;</a>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <a href="#top">Back to top ↑</a> · <a href="index.html">Return to my professional site</a>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matthew Soderborg | Finance Student at BYU</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root { --navy: #0b2545; --blue: #13315c; --accent: #e0a526; }
+    body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1f2933; }
+    .navbar { background: var(--navy); }
+    .hero { background: linear-gradient(135deg, var(--navy), #1d4e89); color: #fff; padding: 6rem 0 5rem; }
+    .hero h1 { font-weight: 700; }
+    .hero .lead { color: #d6e2f0; }
+    .btn-accent { background: var(--accent); color: var(--navy); font-weight: 600; border: none; }
+    .btn-accent:hover { background: #c98f14; color: #fff; }
+    .section-title { color: var(--navy); font-weight: 700; }
+    .card { border: none; box-shadow: 0 4px 18px rgba(11,37,69,.08); }
+    .card .bi { font-size: 2rem; color: var(--accent); }
+    footer { background: var(--navy); color: #c9d6e6; }
+    .avatar { width: 180px; height: 180px; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Matthew Soderborg</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="resume.html">Résumé</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-8">
+        <p class="text-uppercase fw-semibold mb-2" style="color: var(--accent); letter-spacing: .1em;">BYU Marriott School of Business</p>
+        <h1 class="display-5 mb-3">Aspiring finance professional who likes knowing exactly where the numbers come from.</h1>
+        <p class="lead mb-4">Pre-business student at Brigham Young University working toward a finance major, with hands-on inventory and operations experience at Trove Brands (BlenderBottle).</p>
+        <a href="resume.html" class="btn btn-accent btn-lg me-2">View my résumé</a>
+        <a href="#about" class="btn btn-outline-light btn-lg">About me</a>
+      </div>
+      <div class="col-lg-4 text-center">
+        <img src="images/monogram.svg" alt="Monogram graphic" class="avatar">
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="py-5">
+  <div class="container">
+    <h2 class="section-title mb-4">About me</h2>
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <p>I'm a student at BYU in Provo, Utah, planning to graduate in Fall 2029 with a degree in finance. Alongside school, I work part time as an inventory associate at Trove Brands in Lehi, where I run cycle counts and reconcile physical inventory against our ERP system. That job taught me how much a business depends on accurate data, and it's a big part of why I want to work in finance.</p>
+        <p>On campus I'm a member of the BYU Finance Society, and I'm competing in the BYU Silver Fund Stock Pitch Competition this semester. Outside of work and school I'm an Eagle Scout, I work out every day, and I love cooking and trying new recipes.</p>
+      </div>
+      <div class="col-lg-5">
+        <div class="card p-4">
+          <h5 class="fw-bold mb-3">Quick facts</h5>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><i class="bi bi-mortarboard me-2"></i>BYU, Pre-Business (Finance), expected Fall 2029</li>
+            <li class="mb-2"><i class="bi bi-briefcase me-2"></i>Inventory Associate, Trove Brands</li>
+            <li class="mb-2"><i class="bi bi-graph-up-arrow me-2"></i>BYU Finance Society member</li>
+            <li><i class="bi bi-award me-2"></i>Eagle Scout</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title mb-4">What I bring</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 p-4">
+          <i class="bi bi-clipboard-data mb-3"></i>
+          <h5 class="fw-bold">Accuracy with data</h5>
+          <p class="mb-0">Every shift I reconcile physical bin counts with Acumatica records and track down discrepancies until they make sense.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4">
+          <i class="bi bi-bar-chart-line mb-3"></i>
+          <h5 class="fw-bold">Analytical skills</h5>
+          <p class="mb-0">I'm building skills in Excel, VBA, Tableau and web development, and applying them to real equity research in a stock pitch.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4">
+          <i class="bi bi-people mb-3"></i>
+          <h5 class="fw-bold">Leadership</h5>
+          <p class="mb-0">As an Eagle Scout, I planned and led an eyeglass donation drive in partnership with OneSight.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-4">
+  <div class="container text-center small">
+    &copy; 2026 Matthew Soderborg &middot; Provo, Utah
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
