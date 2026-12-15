@@ -127,7 +127,7 @@ ul ul, ol ul {
 .video-wrap {
   position: relative;
   width: 100%;
-  padding-top: 56.25%;    /* 16:9 aspect ratio */
+  padding-top: 56.25%;    
 }
 
 .video-wrap iframe {
